@@ -102,8 +102,6 @@ nav ul a:hover{
     color:#ff6b00;
 }
 
-
-
 .hero{
     min-height:100vh;
     display:flex;
@@ -240,40 +238,6 @@ nav ul a:hover{
     font-size:16px;
 }
 
-/* ==========================
-Responsive
-========================== */
-
-@media(max-width:992px){
-
-.hero{
-    flex-direction:column;
-    text-align:center;
-    padding-top:150px;
-}
-
-.hero-buttons{
-    justify-content:center;
-}
-
-.about{
-    grid-template-columns:1fr;
-}
-
-nav ul{
-    display:none;
-}
-
-.hero-content h1{
-    font-size:50px;
-}
-
-}
-
-/*==========================
-SECTION TITLE
-==========================*/
-
 .section-title{
     text-align:center;
     margin-bottom:60px;
@@ -296,10 +260,6 @@ SECTION TITLE
     margin:auto;
     line-height:1.8;
 }
-
-/*==========================
-MENU
-==========================*/
 
 .menu{
     background:#111;
@@ -374,10 +334,6 @@ MENU
     color:#111;
 }
 
-/*==========================
-BEST SELLER
-==========================*/
-
 .bestseller{
     background:#1b1b1b;
 }
@@ -430,111 +386,34 @@ BEST SELLER
     font-size:42px;
 }
 
-/*==========================
-RESPONSIVE
-==========================*/
-
-@media(max-width:992px){
-
-.best-container{
-    grid-template-columns:1fr;
-}
-
-.best-content{
-    text-align:center;
-}
-
-.best-content ul{
-    text-align:left;
-    display:inline-block;
-}
-
-.price-box{
-    justify-content:center;
-}
-
-}
-
-/*==========================
-GALLERY
-==========================*/
-
 .gallery{
-
     background:#1b1b1b;
-
 }
 
 .gallery-container{
-
     display:grid;
-
     grid-template-columns:repeat(3,1fr);
-
     gap:25px;
-
     margin-top:60px;
-
 }
 
 .gallery-item{
-
     position:relative;
-
     overflow:hidden;
-
     border-radius:20px;
-
     cursor:pointer;
-
 }
 
 .gallery-item img{
-
     width:100%;
-
     height:320px;
-
     object-fit:cover;
-
     transition:.6s;
-
 }
 
 .gallery-item:hover img{
-
     transform:scale(1.12);
-
 }
-
-
-/*==========================
-Responsive
-==========================*/
-
-@media(max-width:992px){
-
-.gallery-container{
-
-grid-template-columns:repeat(2,1fr);
-
-}
-
-}
-
-@media(max-width:600px){
-
-.gallery-container{
-
-grid-template-columns:1fr;
-
-}
-
-}
-
-/*==========================
-WHY
-==========================*/
 
 .why{
     background:#111;
@@ -573,10 +452,6 @@ WHY
     line-height:1.8;
 }
 
-/*==========================
-STATS
-==========================*/
-
 .stats{
     background:#ff6b00;
     display:grid;
@@ -592,10 +467,6 @@ STATS
 .stat p{
     font-size:18px;
 }
-
-/*==========================
-OFFER
-==========================*/
 
 .offer{
     background: linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url(images/offer.png);
@@ -625,35 +496,6 @@ OFFER
     color:#ddd;
     margin-bottom:35px;
 }
-
-/*==========================
-Responsive
-==========================*/
-
-@media(max-width:900px){
-
-.stats{
-    grid-template-columns:repeat(2,1fr);
-    gap:40px;
-}
-
-.offer h2{
-    font-size:40px;
-}
-
-}
-
-@media(max-width:600px){
-
-.stats{
-    grid-template-columns:1fr;
-}
-
-}
-
-/*==========================
-CONTACT
-==========================*/
 
 .contact{
     background:#111;
@@ -721,10 +563,6 @@ CONTACT
     border:none;
     cursor:pointer;
 }
-
-/*==========================
-FOOTER
-==========================*/
 
 footer{
     background:#0a0a0a;
@@ -796,28 +634,4 @@ footer hr{
 .copyright{
     text-align:center;
     color:#bdbdbd;
-}
-
-/*==========================
-RESPONSIVE
-==========================*/
-
-@media(max-width:992px){
-
-.contact-container{
-    grid-template-columns:1fr;
-}
-
-.footer-container{
-    grid-template-columns:1fr 1fr;
-}
-
-}
-
-@media(max-width:600px){
-
-.footer-container{
-    grid-template-columns:1fr;
-}
-
 }
